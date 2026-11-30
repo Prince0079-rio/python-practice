@@ -8,7 +8,7 @@ print("       TEAM T12 - AIRLINE PASSENGER ANALYSIS")
 print("=" * 55)
 
 # Load dataset
-df = pd.read_csv("data/flights.csv")
+df = pd.read_csv(r"T12_Airline_Passenger_Analysis\data\flights.csv")
 
 # Dataset overview
 print("\n1. DATASET OVERVIEW")
@@ -47,7 +47,7 @@ print("\n6. HIGHEST PASSENGER RECORD")
 print(highest_record)
 
 # Create output folder
-os.makedirs("outputs", exist_ok=True)
+os.makedirs("T12_Airline_Passenger_Analysis/outputs", exist_ok=True)
 
 # Graph 1: Yearly passenger trends
 plt.figure(figsize=(10, 5))
@@ -57,7 +57,7 @@ plt.xlabel("Year")
 plt.ylabel("Total Passengers")
 plt.grid(True)
 plt.tight_layout()
-plt.savefig("outputs/yearly_trend.png")
+plt.savefig("T12_Airline_Passenger_Analysis/outputs/yearly_trend.png")
 plt.show()
 
 # Graph 2: Monthly passenger analysis
@@ -78,7 +78,7 @@ plt.xlabel("Month")
 plt.ylabel("Average Passengers")
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig("outputs/monthly_analysis.png")
+plt.savefig("T12_Airline_Passenger_Analysis/outputs/monthly_analysis.png")
 plt.show()
 
 # Graph 3: Passenger heatmap
@@ -96,7 +96,7 @@ plt.title("Airline Passenger Traffic Heatmap")
 plt.xlabel("Year")
 plt.ylabel("Month")
 plt.tight_layout()
-plt.savefig("outputs/passenger_heatmap.png")
+plt.savefig("T12_Airline_Passenger_Analysis/outputs/passenger_heatmap.png")
 plt.show()
 
 print("\n" + "=" * 55)
