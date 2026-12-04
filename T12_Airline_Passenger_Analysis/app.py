@@ -13,7 +13,7 @@ st.set_page_config(
 # Load dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/flights.csv")
+    return pd.read_csv("T12_Airline_Passenger_Analysis\data/flights.csv")
 
 df = load_data()
 
